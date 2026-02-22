@@ -7,9 +7,10 @@
     "start": "tsx index.ts",
     "dev": "tsx watch index.ts",
     "build": "tsc",
-    "test": "vitest",
-    "test:ui": "vitest --ui",
-    "test:run": "vitest run"
+    "test": "NODE_ENV=test vitest",
+    "test:ui": " NODE_ENV=test vitest --ui",
+    "test:run": " NODE_ENV=test vitest run",
+    "test:watch": "NODE_ENV=test vitest"
   },
   "keywords": [],
   "author": "",
@@ -24,7 +25,10 @@
     "@types/cors": "^2.8.13",
     "@types/express": "^4.17.17",
     "@types/node": "^20.10.0",
+    "@types/supertest": "^6.0.3",
+    "supertest": "^7.2.2",
     "tsx": "^4.7.0",
-    "typescript": "^5.3.3"
+    "typescript": "^5.3.3",
+    "vitest": "^4.0.18"
   }
 }
